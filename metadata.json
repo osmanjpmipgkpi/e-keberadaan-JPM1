@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Rekod Keberadaan JPM IPGKPI",
+  "description": "Sistem pengurusan keberadaan pensyarah Jabatan Pengajian Melayu IPG Kampus Pendidikan Islam dengan fungsi kelulusan Ketua Jabatan dan eksport data ke Excel.",
+  "requestFramePermissions": []
+}
